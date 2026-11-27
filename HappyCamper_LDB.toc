@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Happy Camper Broker
+## Notes: Camp-buff detection and reminders in LibDataBroker. Click for Happy Camper's supplies.
+## Author: Baraius
+## Version: 1.0.1
+## Dependencies: HappyCamper
+## SavedVariables: HappyCamperLDBDB
+
+Libs\LibStub.lua
+Libs\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1.lua
+Status.lua
+Broker.lua
