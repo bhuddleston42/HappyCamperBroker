@@ -1,26 +1,17 @@
 # Happy Camper Broker
 
-Camp buff status and Happy Camper controls on your broker bar.
+Put camp-buff information and Happy Camper controls on your LibDataBroker bar in WoW Forever.
 
-For **World of Warcraft: Forever** (interface 16001).
+- Hover for camp buffs, missing buffs, and remaining time.
+- Left-click shows or hides the supplies panel.
+- Right-click opens Happy Camper options.
+- Snooze reminders or adjust their warning time with `/hcldb`.
 
-- Camp-buff status, missing buffs and expiration information.
-- Convenient access to Happy Camper controls.
-- A lightweight companion to the original Happy Camper addon.
+## Setup
 
-## Requirements
+Requires [Happy Camper](https://www.curseforge.com/wow/addons/happy-camper) addon and a LibDataBroker display such as Bazooka. Enable the **Happy Camper** broker object.
 
-HappyCamper
-
-A LibDataBroker display such as Bazooka is needed to show broker controls.
-
-## Controls
-
-Use the Happy Camper broker object.
-
-## Installation
-
-Install through CurseForge or extract the ZIP into your Forever Interface/AddOns folder. Keep the packaged folder name `HappyCamper_LDB` unchanged; this also preserves existing saved settings. Enable the listed dependencies.
+[Source code](https://github.com/bhuddleston42/HappyCamperBroker) · [Report an issue](https://github.com/bhuddleston42/HappyCamperBroker/issues)
 
 ## Publishing
 
