@@ -1,3 +1,7 @@
+## 1.0.2
+
+- Add /hb and /hcl shortcuts when available.
+
 ## 1.0.1
 
 - Published the standalone Happy Camper Broker companion for WoW Forever.

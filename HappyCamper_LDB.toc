@@ -2,7 +2,7 @@
 ## Title: Happy Camper Broker
 ## Notes: Camp-buff detection and reminders in LibDataBroker. Click for Happy Camper's supplies.
 ## Author: Baraius
-## Version: 1.0.1
+## Version: 1.0.2
 ## X-Curse-Project-ID: 1836153
 ## Dependencies: HappyCamper
 ## SavedVariables: HappyCamperLDBDB
