@@ -2,6 +2,8 @@
 
 Put camp-buff information and Happy Camper controls on your LibDataBroker bar in WoW Forever.
 
+![Camp buffs and remaining time](https://media.forgecdn.net/attachments/2316/1/happy-camper-png.png)
+
 - Hover for camp buffs, missing buffs, and remaining time.
 - Left-click shows or hides the supplies panel.
 - Right-click opens Happy Camper options.
@@ -11,7 +13,7 @@ Put camp-buff information and Happy Camper controls on your LibDataBroker bar in
 
 Requires [Happy Camper](https://www.curseforge.com/wow/addons/happy-camper) addon and a LibDataBroker display.
 
-## Put it on your bar
+## What's a broker?
 
 A broker is a small icon or live readout from an addon. Choose **Happy Camper LDB** to check camp buffs and time remaining.
 
