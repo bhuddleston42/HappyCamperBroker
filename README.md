@@ -9,7 +9,15 @@ Put camp-buff information and Happy Camper controls on your LibDataBroker bar in
 
 ## Setup
 
-Requires [Happy Camper](https://www.curseforge.com/wow/addons/happy-camper) addon and a LibDataBroker display such as Bazooka. Enable the **Happy Camper** broker object.
+Requires [Happy Camper](https://www.curseforge.com/wow/addons/happy-camper) addon and a LibDataBroker display.
+
+## Put it on your bar
+
+A broker is a small icon or live readout from an addon. Choose **Happy Camper LDB** to check camp buffs and time remaining.
+
+- **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
+- **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
+- **Standalone bars** — Try the new [Broker Warden](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
 
 [Source code](https://github.com/bhuddleston42/HappyCamperBroker) · [Report an issue](https://github.com/bhuddleston42/HappyCamperBroker/issues)
 
