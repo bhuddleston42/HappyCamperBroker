@@ -15,11 +15,13 @@ Requires [Happy Camper](https://www.curseforge.com/wow/addons/happy-camper) addo
 
 ## What's a broker?
 
-A broker is a small icon or live readout from an addon. Choose **Happy Camper LDB** to check camp buffs and time remaining.
+A broker is a small icon or live readout from an addon. Choose **Happy Camper** to check camp buffs and time remaining.
+
+Broker Steward brings your existing position over automatically. If a slot in another display is empty after updating, select the new name above.
 
 - **Ellesmere UI** — In Data Bars, add a **Broker Plugin** block and choose the source.
 - **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
-- **Standalone bars** — Try the new [Broker Warden](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
+- **Standalone bars** — Try [Broker Steward](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
 
 [Source code](https://github.com/bhuddleston42/HappyCamperBroker) · [Report an issue](https://github.com/bhuddleston42/HappyCamperBroker/issues)
 

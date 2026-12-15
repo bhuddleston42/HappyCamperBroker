@@ -1,3 +1,7 @@
+## 1.0.3
+
+- Choose Happy Camper in your broker display. The picker, chat messages and tooltip now use the same name.
+
 ## 1.0.2
 
 - Add /hb and /hcl shortcuts when available.

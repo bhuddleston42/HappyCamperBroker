@@ -22,7 +22,7 @@ local function HC()
 end
 
 local function Message(text)
-    if DEFAULT_CHAT_FRAME then DEFAULT_CHAT_FRAME:AddMessage("|cff66ccffHappy Camper LDB:|r " .. text) end
+    if DEFAULT_CHAT_FRAME then DEFAULT_CHAT_FRAME:AddMessage("|cff66ccffHappy Camper:|r " .. text) end
 end
 
 local function InCombat()
@@ -177,7 +177,7 @@ local function Init()
     end
     if not Number(HappyCamperLDBDB.warningSeconds) then HappyCamperLDBDB.warningSeconds = 300 end
     local ldb = LibStub("LibDataBroker-1.1")
-    broker = ldb:NewDataObject("Happy Camper LDB", {
+    broker = ldb:NewDataObject("Happy Camper", {
         type = "data source", label = "Happy Camper", text = "Camp: checking",
         icon = icon, OnClick = Click, OnTooltipShow = Tooltip,
     })
