@@ -1,3 +1,7 @@
+## 1.1.0
+
+- Save named profiles for warning time and quiet mode. Share future changes or copy settings once.
+
 ## 1.0.3
 
 - Choose Happy Camper in your broker display. The picker, chat messages and tooltip now use the same name.

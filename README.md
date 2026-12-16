@@ -9,6 +9,12 @@ Put camp-buff information and Happy Camper controls on your LibDataBroker bar in
 - Right-click opens Happy Camper options.
 - Snooze reminders or adjust their warning time with `/hcldb`.
 
+## Named settings profiles
+
+Open **Profiles** to save warning time and quiet mode. Each character starts with a separate profile. Choose a profile under **Current profile** to share future edits. **Copy from** replaces the active settings once. Use **Save as** first if you want a separate copy. Switching profiles takes effect in game.
+
+Warning time and quiet mode transfer. Snoozes and the original window settings stay local.
+
 ## Setup
 
 Requires [Happy Camper](https://www.curseforge.com/wow/addons/happy-camper) addon and a LibDataBroker display.

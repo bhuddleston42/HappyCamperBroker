@@ -182,6 +182,8 @@ local function Init()
         icon = icon, OnClick = Click, OnTooltipShow = Tooltip,
     })
     ready = true
+    addon.brokerReady,addon.RefreshBroker=true,Update
+    if addon.StartProfiles then addon.StartProfiles() end
     QuietUI(ns)
     if InCombat() then addon.pendingQuiet = true end
     Update()
