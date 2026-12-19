@@ -29,6 +29,10 @@ Broker Steward brings your existing position over automatically. If a slot in an
 - **Daylight** — Pick the broker for a **Data Texts** slot in the Info Panel.
 - **Standalone bars** — Try [Broker Steward](https://github.com/bhuddleston42/BrokerWarden), Titan Panel or Bazooka. One display is enough.
 
+## UI support
+
+The **Profiles** window automatically matches **Daylight**, **Ellesmere UI** or **ForeverForge UI**. With the standard **Blizzard UI**, it uses Blizzard controls. Your broker bar controls how the camp icon and text look.
+
 [Source code](https://github.com/bhuddleston42/HappyCamperBroker) · [Report an issue](https://github.com/bhuddleston42/HappyCamperBroker/issues)
 
 ## Publishing
