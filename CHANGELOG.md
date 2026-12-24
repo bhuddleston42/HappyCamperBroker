@@ -1,3 +1,9 @@
+## 1.1.1
+
+### New
+
+- Open **What's New** in settings to read recent changes in game.
+
 ## 1.1.0
 
 - Save named profiles for warning time and quiet mode. Share future changes or copy settings once.
